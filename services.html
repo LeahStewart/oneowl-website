@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services &amp; Packages | One Owl Business Solutions</title>
+  <meta name="description" content="Three flexible virtual assistance packages for busy founders and executives — from calendar and email management to full Chief of Staff–level strategic support.">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Services-page specific styles */
+    .compare-table { width: 100%; border-collapse: collapse; margin-top: 3rem; }
+    .compare-table th, .compare-table td {
+      padding: 1rem 1.25rem; text-align: left;
+      border-bottom: 1px solid var(--border); font-size: 0.88rem;
+    }
+    .compare-table thead th {
+      background: var(--navy); color: var(--white);
+      font-family: var(--font-head); font-size: 1rem; font-weight: 600;
+    }
+    .compare-table thead th:first-child { border-radius: var(--radius-sm) 0 0 0; }
+    .compare-table thead th:last-child  { border-radius: 0 var(--radius-sm) 0 0; }
+    .compare-table thead th.highlight { background: var(--teal); }
+    .compare-table tbody tr:hover { background: var(--off-white); }
+    .compare-table .cat-row td {
+      background: var(--off-white); font-weight: 700; color: var(--navy);
+      font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em;
+    }
+    .compare-table .feature-name { color: var(--mid-text); }
+    .yes-cell  { color: var(--teal); font-size: 1.1rem; font-weight: 700; text-align: center; }
+    .no-cell   { color: var(--border); font-size: 1.1rem; text-align: center; }
+    .col-center { text-align: center; }
+
+    .faq-item {
+      border: 1px solid var(--border); border-radius: var(--radius);
+      margin-bottom: 1rem; overflow: hidden;
+    }
+    .faq-q {
+      width: 100%; text-align: left; background: var(--white);
+      border: none; padding: 1.25rem 1.5rem; cursor: pointer;
+      font-family: var(--font-head); font-size: 1.05rem; font-weight: 600;
+      color: var(--navy); display: flex; justify-content: space-between; align-items: center;
+      transition: background 0.2s;
+    }
+    .faq-q:hover { background: var(--off-white); }
+    .faq-q .faq-icon {
+      font-size: 1.2rem; color: var(--teal); transition: transform 0.3s; flex-shrink: 0; margin-left: 1rem;
+    }
+    .faq-q.open .faq-icon { transform: rotate(45deg); }
+    .faq-a {
+      display: none; padding: 0 1.5rem 1.25rem;
+      color: var(--mid-text); font-size: 0.93rem; line-height: 1.78;
+    }
+    .faq-a.open { display: block; }
+  </style>
+</head>
+<body>
+
+  <!-- ======== NAVIGATION ======== -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="navbar-logo">
+        <img src="assets/owl_logo.png" alt="One Owl Business Solutions">
+        <div>
+          <div class="brand-name">One Owl Business Solutions</div>
+          <div class="brand-tagline">We put the fun in functional</div>
+        </div>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="navbar-nav" id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html" class="active">Services</a></li>
+        <li><a href="contact.html" class="nav-cta">Let's Talk</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ======== PAGE HERO ======== -->
+  <section class="page-hero">
+    <div class="container page-hero-inner">
+      <span class="section-label">Services &amp; Packages</span>
+      <h1>Find Your Perfect<br>Level of Support.</h1>
+      <p class="lead">Three tiers, precisely designed. Start where you need to and grow from there.</p>
+    </div>
+  </section>
+
+  <!-- ======== PACKAGES FULL ======== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Choose Your Package</span>
+        <h2>Built for Founders Who<br>Are Done Doing It All</h2>
+        <p>Every package includes clear communication, AI-accelerated workflows, and the reliability of a partner who treats your business like their own.</p>
+        <div class="divider"></div>
+      </div>
+
+      <div class="packages-grid">
+
+        <!-- ESSENTIALS -->
+        <div class="pkg-card">
+          <div class="pkg-header">
+            <span class="pkg-hours">5</span>
+            <div class="pkg-hours-lbl">Hours per week</div>
+            <div class="pkg-name">Essentials</div>
+            <div class="pkg-tagline">Calm your calendar. Clear your inbox.</div>
+          </div>
+          <div class="pkg-body">
+            <p style="font-size:0.88rem;color:var(--mid-text);margin-bottom:1.5rem;line-height:1.7;">
+              For busy executives who need the fundamentals handled with precision. Your time and inbox — protected, prioritized, and managed so you only deal with what actually needs you.
+            </p>
+            <ul class="pkg-features">
+              <li><span class="check">✓</span>Calendar management &amp; scheduling</li>
+              <li><span class="check">✓</span>Email triage, inbox management &amp; drafting</li>
+              <li><span class="check">✓</span>Meeting coordination &amp; logistics</li>
+              <li><span class="check">✓</span>Appointment booking &amp; follow-up reminders</li>
+              <li><span class="check">✓</span>Weekly check-in &amp; priority alignment</li>
+            </ul>
+          </div>
+          <div class="pkg-footer">
+            <a href="contact.html" class="btn btn-outline btn-block">Enquire About Essentials</a>
+            <p class="pkg-note">Great for: Founders who need their time back, fast</p>
+          </div>
+        </div>
+
+        <!-- MOMENTUM -->
+        <div class="pkg-card popular">
+          <div class="pkg-popular-badge">Most Popular</div>
+          <div class="pkg-header">
+            <span class="pkg-hours">10</span>
+            <div class="pkg-hours-lbl">Hours per week</div>
+            <div class="pkg-name">Momentum</div>
+            <div class="pkg-tagline">Build systems, not fires.</div>
+          </div>
+          <div class="pkg-body">
+            <p style="font-size:0.88rem;color:var(--mid-text);margin-bottom:1.5rem;line-height:1.7;">
+              For founders ready to go beyond inbox management. This package adds office operations and process streamlining so your business starts running with you, not because of you.
+            </p>
+            <ul class="pkg-features">
+              <li><span class="check">✓</span>Everything in Essentials</li>
+              <li><span class="check">✓</span>Basic office management (supplies, vendors, facilities)</li>
+              <li><span class="check">✓</span>Supplier &amp; vendor coordination</li>
+              <li><span class="check">✓</span>Process identification &amp; streamlining</li>
+              <li><span class="check">✓</span>Basic SOP creation &amp; documentation</li>
+              <li><span class="check">✓</span>Research, data gathering &amp; light reporting</li>
+              <li><span class="check">✓</span>Bi-weekly strategic check-in</li>
+            </ul>
+          </div>
+          <div class="pkg-footer">
+            <a href="contact.html" class="btn btn-primary btn-block">Enquire About Momentum</a>
+            <p class="pkg-note">Great for: Growing teams who need structure built in</p>
+          </div>
+        </div>
+
+        <!-- COMMAND -->
+        <div class="pkg-card">
+          <div class="pkg-header">
+            <span class="pkg-hours">20</span>
+            <div class="pkg-hours-lbl">Hours per week</div>
+            <div class="pkg-name">Command</div>
+            <div class="pkg-tagline">Your executive powerhouse.</div>
+          </div>
+          <div class="pkg-body">
+            <p style="font-size:0.88rem;color:var(--mid-text);margin-bottom:1.5rem;line-height:1.7;">
+              For CEOs ready for a true Chief of Staff–level partner. This is full-spectrum executive support — from managing your inbox to preparing your board package to designing your OKR framework.
+            </p>
+            <ul class="pkg-features">
+              <li><span class="check">✓</span>Everything in Momentum</li>
+              <li><span class="check">✓</span>Finance reconciliation &amp; expense reporting</li>
+              <li><span class="check">✓</span>Strategic planning &amp; OKR framework support</li>
+              <li><span class="check">✓</span>Board &amp; investor document preparation</li>
+              <li><span class="check">✓</span>Deck, presentation &amp; proposal creation</li>
+              <li><span class="check">✓</span>Meeting minutes &amp; action register management</li>
+              <li><span class="check">✓</span>Document review &amp; editing for quality</li>
+              <li><span class="check">✓</span>AI workflow setup &amp; automation</li>
+              <li><span class="check">✓</span>Chief of Staff–level strategic advisory</li>
+              <li><span class="check">✓</span>Weekly strategic partnership session</li>
+            </ul>
+          </div>
+          <div class="pkg-footer">
+            <a href="contact.html" class="btn btn-outline btn-block">Enquire About Command</a>
+            <p class="pkg-note">Great for: CEOs scaling fast who need a real partner</p>
+          </div>
+        </div>
+
+      </div>
+
+      <p style="text-align:center;margin-top:2rem;font-size:0.88rem;color:var(--mid-text);font-style:italic;">
+        Need something in between? Custom arrangements and add-on hours are available. <a href="contact.html" style="color:var(--teal);font-weight:600;">Let's talk →</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ======== WHAT'S INCLUDED COMPARISON ======== -->
+  <section class="section bg-off-white">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Side by Side</span>
+        <h2>Full Feature Comparison</h2>
+        <div class="divider"></div>
+      </div>
+      <div style="overflow-x:auto;">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th style="width:40%;">Feature</th>
+              <th class="col-center">Essentials<br><span style="font-size:0.75rem;opacity:0.75;font-family:var(--font-body);">5 hrs/wk</span></th>
+              <th class="col-center highlight">Momentum<br><span style="font-size:0.75rem;opacity:0.75;font-family:var(--font-body);">10 hrs/wk</span></th>
+              <th class="col-center">Command<br><span style="font-size:0.75rem;opacity:0.75;font-family:var(--font-body);">20 hrs/wk</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="cat-row"><td colspan="4">📅 Scheduling &amp; Communications</td></tr>
+            <tr><td class="feature-name">Calendar management &amp; scheduling</td><td class="yes-cell">✓</td><td class="yes-cell">✓</td><td class="yes-cell">✓</td></tr>
+            <tr><td class="feature-name">Email triage &amp; inbox management</td><td class="yes-cell">✓</td><td class="yes-cell">✓</td><td class="yes-cell">✓</td></tr>
+            <tr><td class="feature-name">Meeting coordination &amp; follow-ups</td><td class="yes-cell">✓</td><td class="yes-cell">✓</td><td class="yes-cell">✓</td></tr>
+            <tr><td class="feature-name">Appointment booking &amp; reminders</td><td class="yes-cell">✓</td><td class="yes-cell">✓</td><td class="yes-cell">✓</td></tr>
+            <tr class="cat-row"><td colspan="4">🏢 Office Management</td></tr>
+            <tr><td class="feature-name">Supply ordering &amp; inventory</td><td class="no-cell">—</td><td class="yes-cell">✓</td><td class="yes-cell">✓</td></tr>
+            <tr><td class="feature-name">Vendor &amp; supplier coordination</td><td class="no-cell">—</td><td class="yes-cell">✓</td><td class="yes-cell">✓</td></tr>
+            <tr><td class="feature-name">Basic research &amp; reporting</td><td class="no-cell">—</td><td class="yes-cell">✓</td><td class="yes-cell">✓</td></tr>
+            <tr class="cat-row"><td colspan="4">⚙️ Process &amp; Systems</td></tr>
+            <tr><td class="feature-name">Process identification &amp; streamlining</td><td class="no-cell">—</td><td class="yes-cell">✓</td><td class="yes-cell">✓</td></tr>
+            <tr><td class="feature-name">SOP creation &amp; documentation</td><td class="no-cell">—</td><td class="yes-cell">✓</td><td class="yes-cell">✓</td></tr>
+            <tr><td class="feature-name">AI workflow setup &amp; automation</td><td class="no-cell">—</td><td class="no-cell">—</td><td class="yes-cell">✓</td></tr>
+            <tr class="cat-row"><td colspan="4">💰 Finance</td></tr>
+            <tr><td class="feature-name">Finance reconciliation</td><td class="no-cell">—</td><td class="no-cell">—</td><td class="yes-cell">✓</td></tr>
+            <tr><td class="feature-name">Expense reporting &amp; management</td><td class="no-cell">—</td><td class="no-cell">—</td><td class="yes-cell">✓</td></tr>
+            <tr class="cat-row"><td colspan="4">📊 Strategic &amp; Executive</td></tr>
+            <tr><td class="feature-name">Strategic planning &amp; OKR support</td><td class="no-cell">—</td><td class="no-cell">—</td><td class="yes-cell">✓</td></tr>
+            <tr><td class="feature-name">Board &amp; investor document prep</td><td class="no-cell">—</td><td class="no-cell">—</td><td class="yes-cell">✓</td></tr>
+            <tr><td class="feature-name">Deck &amp; presentation creation</td><td class="no-cell">—</td><td class="no-cell">—</td><td class="yes-cell">✓</td></tr>
+            <tr><td class="feature-name">Meeting minutes &amp; action registers</td><td class="no-cell">—</td><td class="no-cell">—</td><td class="yes-cell">✓</td></tr>
+            <tr><td class="feature-name">Chief of Staff–level advisory</td><td class="no-cell">—</td><td class="no-cell">—</td><td class="yes-cell">✓</td></tr>
+            <tr class="cat-row"><td colspan="4">🤝 Partnership &amp; Check-ins</td></tr>
+            <tr><td class="feature-name">Weekly priority alignment call</td><td class="yes-cell">✓</td><td class="yes-cell">✓</td><td class="yes-cell">✓</td></tr>
+            <tr><td class="feature-name">Bi-weekly strategic check-in</td><td class="no-cell">—</td><td class="yes-cell">✓</td><td class="yes-cell">✓</td></tr>
+            <tr><td class="feature-name">Weekly strategic partnership session</td><td class="no-cell">—</td><td class="no-cell">—</td><td class="yes-cell">✓</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== AI ADVANTAGE ======== -->
+  <section class="section">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;">
+        <div>
+          <span class="section-label">The One Owl Difference</span>
+          <h2>AI-Enabled from Day One</h2>
+          <p style="margin-bottom:1.25rem;">Every package benefits from my AI-accelerated approach. I don't just manage tasks — I engineer workflows that compress the time it takes to complete them, so you get more done within your package hours.</p>
+          <p style="margin-bottom:1.5rem;">Using Claude, Fireflies.ai, Make (Integromat), and custom automation, I've helped CEOs reclaim 8–12 hours of focus time per week — time that goes back to the work that only they can do.</p>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:0.85rem;">
+            <li style="display:flex;align-items:flex-start;gap:0.75rem;font-size:0.9rem;color:var(--mid-text);">
+              <span style="color:var(--teal);font-size:1.1rem;margin-top:-2px;">✦</span>
+              Meeting transcripts converted to action registers automatically
+            </li>
+            <li style="display:flex;align-items:flex-start;gap:0.75rem;font-size:0.9rem;color:var(--mid-text);">
+              <span style="color:var(--teal);font-size:1.1rem;margin-top:-2px;">✦</span>
+              Executive briefings drafted and delivered before your morning
+            </li>
+            <li style="display:flex;align-items:flex-start;gap:0.75rem;font-size:0.9rem;color:var(--mid-text);">
+              <span style="color:var(--teal);font-size:1.1rem;margin-top:-2px;">✦</span>
+              Stakeholder reports and document workflows automated
+            </li>
+            <li style="display:flex;align-items:flex-start;gap:0.75rem;font-size:0.9rem;color:var(--mid-text);">
+              <span style="color:var(--teal);font-size:1.1rem;margin-top:-2px;">✦</span>
+              60% reduction in post-meeting debrief cycles
+            </li>
+          </ul>
+        </div>
+        <div style="background:var(--teal-light);border-radius:var(--radius);padding:3rem;border:1px solid var(--teal-mid);">
+          <div style="font-family:var(--font-head);font-size:2rem;font-weight:600;color:var(--navy);margin-bottom:1rem;">Not just support.<br><em style="color:var(--teal);">Strategic leverage.</em></div>
+          <p style="font-size:0.9rem;margin-bottom:2rem;">Every hour you invest in One Owl returns multiples. That's not a promise — it's a system.</p>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+            <div style="text-align:center;background:var(--white);border-radius:var(--radius-sm);padding:1.25rem;">
+              <span style="font-family:var(--font-head);font-size:2rem;color:var(--navy);font-weight:700;">8–12</span>
+              <div style="font-size:0.75rem;color:var(--mid-text);text-transform:uppercase;letter-spacing:0.06em;margin-top:0.2rem;">CEO Hours Reclaimed / Week</div>
+            </div>
+            <div style="text-align:center;background:var(--white);border-radius:var(--radius-sm);padding:1.25rem;">
+              <span style="font-family:var(--font-head);font-size:2rem;color:var(--navy);font-weight:700;">60%</span>
+              <div style="font-size:0.75rem;color:var(--mid-text);text-transform:uppercase;letter-spacing:0.06em;margin-top:0.2rem;">Faster Debrief Cycles</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== FAQ ======== -->
+  <section class="section bg-off-white">
+    <div class="container-narrow">
+      <div class="section-header">
+        <span class="section-label">Questions</span>
+        <h2>Frequently Asked</h2>
+        <div class="divider"></div>
+      </div>
+      <div style="margin-top:3rem;">
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFAQ(this)">
+            How does a typical engagement start?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            We start with a free 30-minute discovery call to talk through your biggest operational pain points, your company's stage, and which package makes sense. From there I send a brief onboarding form to understand your systems, preferences, and priorities — and then we hit the ground running within the first week.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFAQ(this)">
+            What time zone do you work in?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            I'm based in Lethbridge, Alberta (Mountain Time), but I regularly work with clients across time zones — including international borders. I'm experienced in managing complex multi-timezone scheduling and communications, and I'm flexible in how we structure our working hours to serve you best.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFAQ(this)">
+            Can I upgrade my package as my needs grow?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            Absolutely. Most clients start at Essentials or Momentum and grow into Command as they see what's possible. Transitioning is straightforward — we review your current needs together and adjust the scope. You can also purchase add-on hours in a given week if a particularly busy period requires more support.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFAQ(this)">
+            Do you sign NDAs and confidentiality agreements?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            Yes, without hesitation. I work with highly sensitive strategic, financial, and operational information across multiple organizations. Every client engagement includes a confidentiality agreement as standard, and I take data security extremely seriously.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFAQ(this)">
+            What if I need something that isn't listed in a package?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            Get in touch and let's talk about it. My background spans M&amp;A coordination, investor relations, luxury travel planning, digital transformation, and more. If it lives in the executive operations and strategic support space, there's a good chance I can help — or I'll tell you honestly if I can't.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFAQ(this)">
+            How quickly can you start?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-a">
+            Depending on availability, I can typically onboard new clients within one to two weeks of our discovery call. If you have an urgent need, mention it in your inquiry and I'll do my best to accommodate.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== CTA ======== -->
+  <section class="cta-section">
+    <div class="container-narrow">
+      <h2>Not Sure Which Package<br>Is Right for You?</h2>
+      <p>Book a free discovery call. In 30 minutes I can tell you exactly where I can create the most impact — and which package gets you there.</p>
+      <div class="cta-actions">
+        <a href="contact.html" class="btn btn-white btn-lg">Book a Free Call</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== FOOTER ======== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">
+            <img src="assets/owl_logo.png" alt="One Owl Business Solutions">
+            <div>
+              <div class="footer-brand-name">One Owl Business Solutions</div>
+              <div class="footer-brand-tag">We put the fun in functional</div>
+            </div>
+          </div>
+          <p class="footer-desc">Strategic virtual assistance for founders and C-suite teams who are done operating in chaos and ready to scale with precision. AI-enabled. Results-driven. Globally available.</p>
+        </div>
+        <div>
+          <div class="footer-col-head">Navigate</div>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Leah</a></li>
+            <li><a href="services.html">Services &amp; Packages</a></li>
+            <li><a href="contact.html">Get in Touch</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-head">Services</div>
+          <ul class="footer-links">
+            <li><a href="services.html">Essentials (5 hrs/wk)</a></li>
+            <li><a href="services.html">Momentum (10 hrs/wk)</a></li>
+            <li><a href="services.html">Command (20 hrs/wk)</a></li>
+            <li><a href="contact.html">Custom Arrangements</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-head">Contact</div>
+          <div class="footer-contact-item">📍 Lethbridge, AB, Canada<br><span style="color:rgba(255,255,255,0.4);font-size:0.78rem;">Serving clients globally</span></div>
+          <div class="footer-contact-item">✉️ <a href="mailto:leahostewart@gmail.com" style="color:rgba(255,255,255,0.55)">leahostewart@gmail.com</a></div>
+          <div class="footer-contact-item">📞 <a href="tel:+14039297401" style="color:rgba(255,255,255,0.55)">+1 (403) 929-7401</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 One Owl Business Solutions. All rights reserved.</span>
+        <span>Lethbridge, AB · Serving founders globally</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 30));
+    const toggle = document.getElementById('navToggle');
+    const menu   = document.getElementById('navMenu');
+    toggle.addEventListener('click', () => menu.classList.toggle('open'));
+
+    function toggleFAQ(btn) {
+      const answer = btn.nextElementSibling;
+      const isOpen = answer.classList.contains('open');
+      document.querySelectorAll('.faq-a').forEach(a => a.classList.remove('open'));
+      document.querySelectorAll('.faq-q').forEach(q => q.classList.remove('open'));
+      if (!isOpen) { answer.classList.add('open'); btn.classList.add('open'); }
+    }
+  </script>
+
+</body>
+</html>
